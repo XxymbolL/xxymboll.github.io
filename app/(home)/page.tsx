@@ -97,7 +97,7 @@ export default function HomePage() {
             Let&apos;s have a chat!
           </p>
           <h2 className="text-3xl font-bold sm:text-4xl">
-            Across the chain
+            Find me across the chain
           </h2>
           <p className="mt-4 text-fd-muted-foreground">
             Always open to chat and collaboration.
