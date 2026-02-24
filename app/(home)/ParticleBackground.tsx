@@ -24,7 +24,7 @@ function generateParticles(count: number): Particle[] {
         size: 10 + Math.random() * 16,
         duration: 12 + Math.random() * 20,
         delay: Math.random() * -30,
-        opacity: 0.06 + Math.random() * 0.12,
+        opacity: 0.12 + Math.random() * 0.16,
     }));
 }
 
